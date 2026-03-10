@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install tf-keras --quiet)",
+      "Bash(pip show tf-keras)",
+      "Bash(pip show tensorflow)",
+      "Bash(pip show transformers)",
+      "Bash(pip show keras)",
+      "Bash(python -c \":*)",
+      "Bash(python3 -c \":*)",
+      "Bash(python3.12 -c \":*)",
+      "Bash(pip3.12 install python-dotenv --quiet)",
+      "Bash(git check-ignore -v .env)"
+    ]
+  }
+}

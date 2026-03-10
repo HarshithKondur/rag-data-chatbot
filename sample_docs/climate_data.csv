@@ -1,0 +1,36 @@
+Year,Global_Temp_Anomaly_C,CO2_ppm,Sea_Level_Rise_mm,Arctic_Ice_Extent_million_km2,Extreme_Weather_Events,Notes
+1990,0.45,354.39,0,12.1,147,Baseline period begins
+1991,0.41,355.59,-3,11.8,152,Mount Pinatubo eruption caused temporary cooling
+1992,0.23,356.37,-6,11.9,141,Post-volcanic cooling effect
+1993,0.24,357.15,-3,12.0,158,
+1994,0.31,358.96,3,11.7,165,
+1995,0.45,360.97,8,11.5,178,First year consistently above 0.4C anomaly
+1996,0.35,362.72,11,12.0,169,
+1997,0.46,363.73,19,11.4,196,Strong El Nino begins
+1998,0.61,366.84,25,11.2,210,Hottest year on record at the time; record El Nino
+1999,0.40,368.17,21,11.6,185,La Nina cooling effect
+2000,0.42,369.71,22,11.4,191,
+2001,0.54,371.28,31,11.1,198,
+2002,0.63,373.22,37,10.9,223,Second strongest El Nino
+2003,0.62,375.98,36,10.8,237,European heatwave kills 70000 people
+2004,0.54,377.38,40,11.0,218,
+2005,0.68,379.80,44,10.6,244,Hottest year on record at the time
+2006,0.61,381.90,47,10.4,251,
+2007,0.66,383.77,53,9.6,276,Record Arctic sea ice minimum
+2008,0.54,385.82,52,10.1,261,
+2009,0.64,387.43,58,10.3,269,
+2010,0.72,389.90,62,10.0,298,Tied with 2005 as hottest year; record high CO2 growth
+2011,0.61,391.65,59,9.8,287,
+2012,0.64,393.87,65,9.1,312,New Arctic sea ice minimum record
+2013,0.68,396.48,68,10.2,298,CO2 first exceeds 400ppm seasonally
+2014,0.75,398.65,74,10.0,321,
+2015,0.90,400.83,84,10.1,356,Hottest year on record; Paris Agreement signed
+2016,1.01,404.21,90,9.5,387,Hottest year on record; extreme El Nino
+2017,0.92,406.53,88,9.8,372,Second hottest year on record
+2018,0.83,408.52,91,9.6,361,
+2019,0.98,411.44,98,9.3,398,Second hottest year on record
+2020,1.02,413.47,102,9.4,421,Hottest year on record (tied); COVID-19 briefly reduced emissions
+2021,0.85,416.18,99,9.2,441,
+2022,0.89,418.53,104,9.0,467,
+2023,1.17,421.08,115,8.8,502,New record; first year consistently above 1.5C threshold
+2024,1.29,423.45,121,8.5,531,Hottest year ever recorded

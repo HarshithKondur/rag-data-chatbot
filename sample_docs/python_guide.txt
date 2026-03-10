@@ -1,0 +1,122 @@
+Python Programming Guide
+
+Introduction to Python
+
+Python is a high-level, interpreted, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected and supports multiple programming paradigms, including structured, object-oriented, and functional programming.
+
+Python was created by Guido van Rossum and first released in 1991. It has become one of the most popular programming languages in the world, particularly for data science, machine learning, web development, and automation.
+
+Python Data Types
+
+Python has several built-in data types:
+
+Numeric Types:
+- int: Integer numbers (e.g., 1, -5, 1000)
+- float: Floating-point numbers (e.g., 3.14, -0.001)
+- complex: Complex numbers (e.g., 2+3j)
+
+Sequence Types:
+- str: String of characters (e.g., "Hello, World!")
+- list: Ordered mutable sequence (e.g., [1, 2, 3])
+- tuple: Ordered immutable sequence (e.g., (1, 2, 3))
+
+Mapping Types:
+- dict: Key-value pairs (e.g., {"name": "Alice", "age": 30})
+
+Set Types:
+- set: Unordered collection of unique elements
+- frozenset: Immutable version of a set
+
+Boolean Type:
+- bool: True or False
+
+Python Control Flow
+
+Conditional Statements:
+Python uses if, elif, and else for conditional execution.
+
+Loops:
+- for loop: Iterates over a sequence or iterable object.
+- while loop: Repeats as long as a condition is True.
+- break: Exits the loop immediately.
+- continue: Skips to the next iteration.
+
+Exception Handling:
+Python uses try, except, else, and finally blocks for exception handling.
+
+Python Functions
+
+Functions are defined using the def keyword. Python supports:
+- Positional arguments
+- Keyword arguments
+- Default parameter values
+- *args for variable positional arguments
+- **kwargs for variable keyword arguments
+- Lambda functions (anonymous functions)
+- Decorators for modifying function behavior
+
+Python Object-Oriented Programming
+
+Python supports OOP with classes and objects:
+- Classes are defined using the class keyword.
+- __init__ is the constructor method.
+- self refers to the instance itself.
+- Python supports inheritance, multiple inheritance, encapsulation, and polymorphism.
+- Properties and class/static methods are supported.
+
+Python Standard Library
+
+Python comes with a rich standard library:
+- os: Operating system interface
+- sys: System-specific parameters and functions
+- math: Mathematical functions
+- datetime: Date and time manipulation
+- json: JSON encoding and decoding
+- re: Regular expressions
+- collections: Specialized container datatypes
+- itertools: Functions for efficient iteration
+- functools: Higher-order functions
+
+Popular Python Libraries for Data Science
+
+NumPy:
+NumPy is the fundamental package for scientific computing in Python. It provides support for large multi-dimensional arrays and matrices, along with a collection of high-level mathematical functions to operate on these arrays.
+
+Pandas:
+Pandas is a fast, powerful, flexible, and easy-to-use open-source data analysis and manipulation tool. It provides data structures like DataFrame and Series for working with structured data.
+
+Matplotlib and Seaborn:
+These are visualization libraries for creating static, animated, and interactive visualizations in Python.
+
+Scikit-learn:
+Scikit-learn is a free machine learning library for Python. It features various classification, regression, and clustering algorithms including support vector machines, random forests, gradient boosting, k-means, and DBSCAN.
+
+TensorFlow and PyTorch:
+These are open-source machine learning frameworks used for building and training deep learning models.
+
+Python Virtual Environments
+
+Virtual environments allow you to create isolated Python environments for different projects:
+- venv: Built-in module for creating virtual environments.
+- conda: Package and environment management system from Anaconda.
+- pipenv: Combines pip and virtualenv.
+- poetry: Dependency management and packaging tool.
+
+Best Practices
+
+Code Style:
+- Follow PEP 8, the Python style guide.
+- Use meaningful variable names.
+- Write docstrings for functions, classes, and modules.
+- Keep functions short and focused on a single task.
+
+Testing:
+- Use unittest or pytest for testing.
+- Write unit tests for your functions.
+- Aim for high test coverage.
+
+Performance:
+- Use list comprehensions instead of loops where appropriate.
+- Use generators for large datasets.
+- Profile code before optimizing.
+- Consider using NumPy for numerical computations.
